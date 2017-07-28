@@ -46,4 +46,5 @@ var serialized = JsonConvert.SerializeObject(person,
 ## Benefits?
 
 Well, you have a way to store your JSON serialization settings separately from model (very useful is cases when you should serialize model that don't belongs to you, e.g. from third-party library).
+
 It's a matter of taste but another benefit of such way of configuration is an opportunity to use a fluent configuration instead of attributes.
