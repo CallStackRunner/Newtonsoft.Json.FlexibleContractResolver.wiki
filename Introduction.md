@@ -32,7 +32,8 @@ var resolver = new FlexibleContractResolver(configuration);
 `FlexibleContractResolver` is a `IContractResolver` implementation, so you just pass it to `JsonSerializerSettings` when you need to [de]serialize a person:
 ```cs
 var person = new Person() { Name = "Pavel", Age = 23, Birthday = DateTime.Now.AddYears(-23) };
-var serialized = JsonConvert.SerializeObject(person, new JsonSerializerSettings() { ContractResolver = resolver });
+var serialized = JsonConvert.SerializeObject(person, 
+    new JsonSerializerSettings() { ContractResolver = resolver });
 ```
 `serialized` string contains following content:
 ```json
