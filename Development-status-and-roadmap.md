@@ -14,4 +14,4 @@ Attempt to describe future of this library performed in following roadmap:
 
 `<<minimal supposed moment of stability>>`
 
-* Bugs fixing, future ideas (some of them are there now but requires investigation)
+* Bugs fixing, future ideas (some of them are there now but requires investigation), approaching to support of the same set of configurable features as Newtonsoft.Json provides
